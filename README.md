@@ -1,4 +1,5 @@
 # VijayaMuchata
+<<<<<<< HEAD
 
 **Humanize AI-generated text locally using Ollama.**
 
@@ -424,3 +425,6 @@ for i, c in enumerate(chunks[:3]):
 ## License
 
 MIT
+=======
+AI-powered forensic analysis and document intelligence platform
+>>>>>>> 8df22280c6a0274841061c293bc04b6b68612893
